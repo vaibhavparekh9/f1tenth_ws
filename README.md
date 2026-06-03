@@ -68,8 +68,10 @@ bash scripts/waypoint_logger.bash
 ## Videos
 
 ### Race 1
-<video src="media/race-1.mp4" autoplay loop muted playsinline></video>
+<img src="media/race-1.gif">
+
 ### Race 2
-<video src="media/race-2.mp4" autoplay loop muted playsinline></video>
+<img src="media/race-2.gif">
+
 ### Race 3
-<video src="media/race-3.mp4" autoplay loop muted playsinline></video>
+<img src="media/race-3.gif">
