@@ -100,7 +100,7 @@ class Race3(Node):
         self.declare_parameter('vis', True)
         self.declare_parameter('vis_obs', True)
         self.declare_parameter('vis_traker', False)
-        self.declare_parameter('waypoints_file', '/home/xiachu/f1tenth_race_ws/waypoints_postprocessed.csv')
+        self.declare_parameter('waypoints_file', '/home/vaibhav/f1tenth_race_ws/waypoints_postprocessed.csv')
         self.declare_parameter('sim', False)
         self.declare_parameter('scan_self_filter_range', 0.0)
         self.declare_parameter('enable_pose_prediction', False)

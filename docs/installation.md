@@ -7,7 +7,7 @@
 ## Clone the repo
 
 ```shell
-git clone https://github.com/ronchuxia/f1tenth_ws.git
+git clone https://github.com/vaibhavparekh9/f1tenth_ws.git
 ```
 
 ## Install the simulation (for simulation)

@@ -13,8 +13,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='xiachu',
-    maintainer_email='xiachu@andrew.cmu.edu',
+    maintainer='vaibhav',
+    maintainer_email='vsparekh@andrew.cmu.edu',
     description='TODO: Package description',
     license='Apache-2.0',
     extras_require={

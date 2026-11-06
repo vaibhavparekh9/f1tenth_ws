@@ -4,7 +4,7 @@
   <name>odom_tuner</name>
   <version>0.0.0</version>
   <description>Odometry tuning tools for F1TENTH.</description>
-  <maintainer email="xiachu@andrew.cmu.edu">xiachu</maintainer>
+  <maintainer email="vsparekh@andrew.cmu.edu">vaibhav</maintainer>
   <license>Apache-2.0</license>
 
   <exec_depend>ackermann_msgs</exec_depend>

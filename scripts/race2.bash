@@ -1,6 +1,6 @@
 #!/bin/bash
 ros2 run race2 pure_pursuit --ros-args \
-    -p waypoints_file:="/home/xiachu/f1tenth_ws/waypoints/race2.csv" \
+    -p waypoints_file:="/home/vaibhav/f1tenth_ws/waypoints/race2.csv" \
     -p sim:=true \
     -p vis:=true \
     -p l_mode:="curvature_speed" \

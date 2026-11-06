@@ -1,7 +1,7 @@
 race3:
   ros__parameters:
     # general
-    waypoints_file: /home/xiachu/f1tenth_ws/waypoints/race3.csv
+    waypoints_file: /home/vaibhav/f1tenth_ws/waypoints/race3.csv
     sim: true
     vis: true
     vis_traker: true

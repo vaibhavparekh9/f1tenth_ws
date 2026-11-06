@@ -44,7 +44,7 @@ class PurePursuit(Node):
     def initialize_parameters(self):
         self.declare_parameter('sim', False)
         self.declare_parameter('vis', True)
-        self.declare_parameter('waypoints_file', '/home/xiachu/f1tenth_race_ws/waypoints_postprocessed.csv')
+        self.declare_parameter('waypoints_file', '/home/vaibhav/f1tenth_race_ws/waypoints_postprocessed.csv')
 
         self.declare_parameter('l_mode', 'fixed')  # 'fixed', 'speed', 'curvature', 'curvature_speed'
         # speed adaptive
